@@ -7,10 +7,9 @@
 ## The venue
 
 - **Name:** Camp Sunnystones
-- **Location:** TODO (region, nearest town, drive time from main catchment)
-- **Capacity:** TODO (overnight beds, day capacity, ceremony/reception capacity)
-- **Facilities:** TODO (accommodation style, dining hall, activity list,
-  ceremony sites, catering arrangements, accessibility)
+- **Location:** Macedon Ranges, Bacchus Marsh, 45 minutes from Melbourne, Ballarat, Geelong and 30 minutes from Tullamarine airport
+- **Capacity:** 90 beds, 150 day capacity and ceremony/reception 
+- **Facilities:** bunk style accommodation with white linen sheets, all ensuited dormitories, dining hall that seats 90, 150 for stand up. Canoeing, Low ropes, archery, bush cooking, hut building, the survival game, geocaching, bouldering wall, beach volleyball court, iniative activities. Wedding site is ceremony site overlooking the Macedon ranges or indoors with courtyard back drop. wheelchair accessible building but not entire property. access to wedding site is possible.
 - **Season:** TODO (open months, peak periods per stream)
 - **Pricing anchors:** TODO (per-student school rate, wedding venue hire range,
   private group day/overnight rates)
